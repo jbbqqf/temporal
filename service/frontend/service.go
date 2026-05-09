@@ -460,6 +460,7 @@ func NewService(
 }
 
 // Start starts the service
+
 func (s *Service) Start() {
 	s.logger.Info("frontend starting")
 
